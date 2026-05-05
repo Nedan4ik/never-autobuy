@@ -1,0 +1,9 @@
+﻿  ItemDeserealizer.cpp
+  main.cpp
+     Создается библиотека D:\VSProjects\TestDLL\x64\Release\TestDLL.lib и объект D:\VSProjects\TestDLL\x64\Release\TestDLL.exp
+  Создание кода
+  2 of 192 functions ( 1.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  TestDLL.vcxproj -> D:\VSProjects\TestDLL\x64\Release\TestDLL.dll

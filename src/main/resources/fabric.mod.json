@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "neverbuy",
+  "version": "${version}",
+  "name": "Never AutoBuy",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/neverbuy/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "ru.nedan.neverbuy.NeverBuy"
+    ]
+  },
+  "mixins": [
+    "neverbuy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}",
+    "neverapi": ">=1.4"
+  }
+}
